@@ -401,12 +401,10 @@ return [
   </div>
 
   <h3>5.1 Default Admin Credentials</h3>
-  <p>A default administrator account is created automatically by the migration. Use these credentials for your first login:</p>
+  <p>The users migration seeds an admin account with a known default password. Change it right after your first login, or edit the seed before importing: replace the hash in <code>schema_migration_users.sql</code> with your own from <code>php -r "echo password_hash('your-password', PASSWORD_BCRYPT);"</code>.</p>
 
   <div class="cred-box">
     <span class="label">URL</span>      <span class="val">http://localhost:8080/login</span>
-    <span class="label">Email</span>    <span class="val">admin@thomascrm.com</span>
-    <span class="label">Password</span> <span class="val">admin1234</span>
   </div>
 
   <div class="box box-danger">

@@ -192,9 +192,4 @@ To see errors on screen while developing, set `APP_DEBUG=1` in the environment. 
 
 ### 5. First login
 
-```
-Email:    admin@thomascrm.com
-Password: admin1234
-```
-
-Change this immediately — the hash ships in `schema_migration_users.sql` and is public to anyone with the repository. Then visit Settings → Modules to enable Invoicing or IT Planning if you want them.
+The users migration seeds an admin account with a known default password. Change it right after your first login, or edit the seed before importing: replace the hash in `schema_migration_users.sql` with your own from `php -r "echo password_hash('your-password', PASSWORD_BCRYPT);"`. Then visit Settings → Modules to enable Invoicing or IT Planning if you want them.

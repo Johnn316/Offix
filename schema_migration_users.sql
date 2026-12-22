@@ -1,7 +1,8 @@
 -- =============================================================================
 -- ThomasCRM — Users Migration
 -- Run against an existing thomas_crm database.
--- Default admin login: admin@thomascrm.com / admin1234
+-- Seeds an admin account with a known default password: change it after first
+-- login, or replace the hash below with your own before importing.
 -- =============================================================================
 
 USE thomas_crm;
@@ -24,7 +25,7 @@ CREATE TABLE IF NOT EXISTS users (
     INDEX idx_users_role  (role)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Default admin (password: admin1234)
+-- Default admin (known default password; change it)
 INSERT IGNORE INTO users (name, email, password, role, language) VALUES
     ('Admin', 'admin@thomascrm.com',
      '$2y$10$O3pXwtlbGdsYUzWg3gFwTuuzbqxOimfVdd0CiKt9na9IH1iHU5WBq',
